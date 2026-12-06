@@ -8,8 +8,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,35:10264A,70:164E8A,100:2563EB&height=240&section=header&text=Tyesha%20Dunbar&fontSize=65&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=CLOUD%20SECURITY%20%7C%20CYBERSECURITY%20%7C%20INFRASTRUCTURE&descSize=16&descAlignY=55&descColor=BFDBFE" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,20:142B5C,45:2563EB,70:F97316,100:FB7185&height=260&section=header&text=Tyesha%20Dunbar&fontSize=68&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=CLOUD%20SECURITY%20%7C%20CYBERSECURITY%20%7C%20INFRASTRUCTURE&descSize=16&descAlignY=65&descColor=FFE4D6" width="100%"/>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Technical+Project+Management+%7C+Cloud+Security;Designing+Secure+%26+Scalable+Infrastructure;AWS+%7C+Linux+%7C+Cybersecurity+%7C+Automation;Building+Toward+Cloud+Security+Architecture" alt="Typing SVG"/>
@@ -358,7 +357,7 @@ I'm particularly interested in conversations involving cloud security, infrastru
 
 BUILDING • SECURING • AUTOMATING • INNOVATING
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:142B52,100:080D1B&height=120&section=footer" width="100%"/>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,20:142B5C,45:2563EB,70:F97316,100:FB7185&height=120&section=footer&animation=fadeIn" width="100%"/>
 </div>
 
