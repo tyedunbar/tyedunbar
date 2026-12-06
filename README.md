@@ -284,19 +284,19 @@ My goal is to understand not only how to deploy technology, but also how to eval
 
 ---
 
-<h2 align="center">📊 GITHUB ACTIVITY & DEVELOPMENT</h2>
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <i>Tracking technical growth, project development, and continuous contributions.</i>
+  <i>A look at my development activity, coding languages, and contributions.</i>
 </p>
 
-<br/>
-
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tyedunbar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img src="https://github-stats-extended.vercel.app/api?username=tyedunbar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tyedunbar&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tyedunbar&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
 
 </div>
 
@@ -304,11 +304,11 @@ My goal is to understand not only how to deploy technology, but also how to eval
 
 <div align="center">
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tyedunbar&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com?user=tyedunbar&theme=tokyonight&hide_border=true" height="165" alt="GitHub Contribution Streak"/>
 
 </div>
 
-<br/>
+---
 
 <p align="center">
   <b>CONTINUOUS LEARNING • CONSISTENT CONTRIBUTIONS • TECHNICAL GROWTH</b>
