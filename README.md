@@ -312,8 +312,19 @@ I'm particularly interested in conversations involving cloud security, infrastru
 
 <div align="center">
 
+<div align="center">
+
 <a href="https://www.linkedin.com/in/tyeshadunbar">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:tyesha.dunbar10@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D946A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/tyedunbar">
+  <img src="https://img.shields.io/badge/GitHub-View%20My%20Portfolio-6D4AFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio"/>
+</a>
+
+</div>
 </a>
 
 </div>
