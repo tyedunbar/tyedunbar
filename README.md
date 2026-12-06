@@ -173,7 +173,6 @@ My technical certification roadmap is designed to develop the capabilities requi
 | Certification | Issuing Organization | Status |
 |---|---|---|
 | Certified ScrumMaster (CSM) | Scrum Alliance | ✅ Earned |
-| SAFe: Leading Teams | Scaled Agile | ✅ Earned |
 | Certified AI-Empowered SAFe Agilist | Scaled Agile | ✅ Earned |
 | Microsoft Certified: Power BI Data Analyst Associate | Microsoft | ✅ Earned |
 | Project Management Professional (PMP) | Project Management Institute | ✅ Earned |
