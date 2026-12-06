@@ -27,11 +27,11 @@ TECHNOLOGY • SECURITY • INFRASTRUCTURE • LEADERSHIP
 
 👩🏽‍💻 ABOUT ME
 
-I am a technical Project Management Professional with experience supporting enterprise technology initiatives, technical project delivery, healthcare operations, process improvement, and cross-functional transformation. My professional background combines strategic project leadership with an expanding technical specialization in Cloud Computing, Cybersecurity, Linux Systems Administration, and Enterprise Infrastructure.
+I am a Technical Project Management Professional with experience supporting enterprise technology initiatives, technical project delivery, healthcare operations, process improvement, and cross-functional transformation. My professional background combines strategic project leadership with an expanding technical specialization in Cloud Computing, Cybersecurity, Linux Systems Administration, and Enterprise Infrastructure.
 
 I am particularly interested in the intersection of Cloud Architecture, Infrastructure Security, Identity and Access Management, and Enterprise Technology Operations.
 
-My approach to technology is rooted in understanding both the business objectives and the technical environments that support them. I enjoy translating complex requirements into structured solutions, coordinating multidisciplinary teams, managing delivery risks, and driving initiatives from planning through implementation. I am actively developing my technical capabilities through hands-on labs, infrastructure projects, security implementations, and continuous professional development.
+My approach to technology is rooted in understanding both the business objectives and the technical environments that support them. I am actively developing my technical capabilities through hands-on labs, infrastructure projects, security implementations, and continuous professional development.
 
 Long-Term Career Objective: Cloud Security Architect or Linux Systems Architect
 
@@ -166,7 +166,31 @@ Programming & Automation
 
 My technical certification roadmap is designed to develop the capabilities required for cloud security engineering, enterprise infrastructure, and security architecture.
 
-CompTIA Security+, AWS Solutions Architect – Associate, Microsoft SC-300, RHCSA, RHCE, CKA, & CKS
+---
+## 🎓 CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+
+### 🏆 Earned Certifications
+
+| Certification | Issuing Organization | Status |
+|---|---|---|
+| Certified ScrumMaster (CSM) | Scrum Alliance | ✅ Earned |
+| SAFe: Leading Teams | Scaled Agile | ✅ Earned |
+| Certified AI-Empowered SAFe Agilist | Scaled Agile | ✅ Earned |
+| Microsoft Certified: Power BI Data Analyst Associate | Microsoft | ✅ Earned |
+| Project Management Professional (PMP) | Project Management Institute | ✅ Earned |
+
+### 📚 Certifications In Progress
+
+| Certification | Issuing Organization | Status |
+|---|---|---|
+| CompTIA Security+ | CompTIA | 🔄 In Progress |
+| AWS Certified Solutions Architect – Associate | Amazon Web Services | 🔄 In Progress |
+| Microsoft Certified: Identity and Access Administrator Associate / SC-300 | Microsoft | 🔄 In Progress |
+| Microsoft Certified: Security Operations Analyst / SC-500 | Microsoft | 📌 Planned |
+| Red Hat Certified System Administrator (RHCSA) | Red Hat | 📌 Planned |
+| Red Hat Certified Engineer (RHCE) | Red Hat | 📌 Planned |
+| Certified Kubernetes Administrator (CKA) | CNCF | 📌 Planned |
+| Certified Kubernetes Security Specialist (CKS) | CNCF | 📌 Planned |
 
 Long-Term Specialization: Cloud Security Architecture, Enterprise Infrastructure Security, and Secure Cloud Engineering.
 <div align="center">
