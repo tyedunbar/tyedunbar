@@ -35,7 +35,6 @@ Long-Term Career Objective: Cloud Security Architect
 
 Professional Focus: Designing, implementing, and securing scalable, resilient, and enterprise-ready technology environments.
 
-<hr/>
 
 <h2 align="center">🎯 AREAS OF SPECIALIZATION</h2>
 
@@ -51,8 +50,6 @@ Professional Focus: Designing, implementing, and securing scalable, resilient, a
 | 📈 **Data & Analytics** | Power BI, Advanced Excel, Data Analysis, KPI Reporting |
 
 </div>
-
-<hr/>
 
 <h2 align="center">⚙️ TECHNOLOGY STACK & TECHNICAL INTERESTS</h2>
 
@@ -108,7 +105,6 @@ Professional Focus: Designing, implementing, and securing scalable, resilient, a
   <img src="https://img.shields.io/badge/Wazuh-Security%20Monitoring-DB2777?style=for-the-badge"/>
 </p>
 
-<hr/>
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
@@ -137,12 +133,12 @@ Professional Focus: Designing, implementing, and securing scalable, resilient, a
 <p align="center">
   <i>My technical toolkit continues to evolve through certifications, labs, and hands-on portfolio projects.</i>
 </p>
-📜 TECHNICAL CERTIFICATION ROADMAP
 
-My technical certification roadmap is designed to develop the capabilities required for cloud security engineering, enterprise infrastructure, and security architecture.
 
----
 ## 🎓 CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+
+📜 TECHNICAL CERTIFICATION ROADMAP
+_My technical certification roadmap is designed to develop the capabilities required for cloud security engineering, enterprise infrastructure, and security architecture._
 
 ### 🏆 Earned Certifications
 
@@ -210,7 +206,6 @@ Long-Term Specialization: Cloud Security Architecture, Enterprise Infrastructure
 </p>
 </div>
 
----
 
 <h2 align="center">🚀 HANDS-ON PROJECT PORTFOLIO</h2>
 
