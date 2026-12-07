@@ -232,47 +232,108 @@ Long-Term Specialization: Cloud Security Architecture, Enterprise Infrastructure
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 </div>
-🚀 HANDS-ON PROJECT PORTFOLIO
 
+---
+
+<h2 align="center">🚀 HANDS-ON PROJECT PORTFOLIO</h2>
+
+<p align="center">
+  <i>Enterprise-focused projects in cloud security, infrastructure engineering, automation, and cybersecurity.</i>
+</p>
 This portfolio is dedicated to documenting practical technical experience through infrastructure labs, security implementations, automation, architecture diagrams, and technical documentation.
 
 Projects are being developed progressively, with an emphasis on reproducibility, security best practices, and enterprise applicability.
+<br/>
 
-☁️ 01. AWS Cloud Architecture & Security
+### 01. Enterprise Linux Hardening & Security Automation
 
-AWS Secure Cloud Infrastructure, AWS VPC architecture, Public and private subnet configurations, IAM roles and access policies, Security groups and network access controls, Cloud infrastructure documentation
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/enterprise-linux-hardening)
 
-Repository: aws-cloud-security-labs
+Linux system administration, security hardening, access controls, configuration management, and automation using Bash and Ansible.
 
-🖥️ 02. Linux & Systems Administration
+**Focus:** Linux | Rocky Linux | Bash | Ansible | OpenSCAP
 
-Enterprise Linux Administration Lab, RHEL system configuration, User and group administration, File permissions and access management, SSH configuration and system hardening, Service management and troubleshooting
+[View Repository](https://github.com/tyedunbar/enterprise-linux-hardening)
 
-Repository: linux-administration-labs
+---
 
-🔐 03. Identity & Access Management
+### 02. AWS Secure Cloud Landing Zone
 
-Enterprise IAM Security Lab, Role-Based Access Control (RBAC), Least-privilege access principles, Multi-Factor Authentication (MFA), Identity lifecycle management, Access reviews and security documentation
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/aws-secure-cloud-landing-zone)
 
-Repository: iam-security-labs
+Enterprise AWS architecture featuring secure networking, IAM governance, encryption, centralized logging, and cloud security controls.
 
-⚙️ 04. Infrastructure as Code
+**Focus:** AWS | IAM | VPC | KMS | CloudTrail | OpenTofu
 
-Terraform Cloud Infrastructure, Infrastructure provisioning, Terraform configuration and modules, Resource management, Cloud deployment automation, Infrastructure documentation
+[View Repository](https://github.com/tyedunbar/aws-secure-cloud-landing-zone)
 
-Repository: terraform-infrastructure
+---
 
-🛡️ 05. Security Engineering
+### 03. Enterprise IAM & Zero Trust Architecture
 
-Security Monitoring & Hardening Lab, Security configuration reviews, System hardening, Log analysis, Vulnerability assessment fundamentals, Security monitoring and incident documentation
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/enterprise-iam-zero-trust)
 
-Repository: security-engineering-labs
+Enterprise identity governance, role-based access control, privileged access management, least privilege, and identity lifecycle automation.
 
-☸️ 06. Container & Kubernetes Security
+**Focus:** IAM | Zero Trust | RBAC | PAM | Python | Access Governance
 
-Kubernetes Administration & Security Lab, Kubernetes cluster administration, RBAC configuration, Network policies, Container security, Workload security and hardening
+[View Repository](https://github.com/tyedunbar/enterprise-iam-zero-trust)
 
-Repository: kubernetes-security-labs
+---
+
+### 04. Secure Infrastructure as Code & DevSecOps
+
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/secure-infrastructure-as-code)
+
+Automated infrastructure provisioning and DevSecOps workflows integrating infrastructure scanning, policy validation, and CI/CD security controls.
+
+**Focus:** OpenTofu | GitHub Actions | Checkov | Trivy | DevSecOps
+
+[View Repository](https://github.com/tyedunbar/secure-infrastructure-as-code)
+
+---
+
+### 05. Cloud Security Monitoring & Incident Response
+
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/cloud-security-monitoring-and-response)
+
+Cloud security monitoring, threat detection, log analysis, vulnerability assessment, and incident response automation.
+
+**Focus:** AWS | Wazuh | CloudTrail | GuardDuty | Python | Incident Response
+
+[View Repository](https://github.com/tyedunbar/cloud-security-monitoring-and-response)
+
+---
+
+### 06. Kubernetes & Container Security
+
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/kubernetes-container-security)
+
+Kubernetes cluster hardening, container security, workload protection, RBAC, network policies, and vulnerability management.
+
+**Focus:** Kubernetes | Docker | RBAC | Trivy | Container Security
+
+[View Repository](https://github.com/tyedunbar/kubernetes-container-security)
+
+---
+
+### 07. Enterprise Cloud Security Architecture
+
+[![Status](https://img.shields.io/badge/Status-Planned-orange)](https://github.com/tyedunbar/enterprise-cloud-security-architecture)
+
+Flagship enterprise architecture project integrating AWS infrastructure, Zero Trust, identity governance, automation, security monitoring, risk management, and operational resilience.
+
+**Focus:** Cloud Security Architecture | AWS | Zero Trust | IAM | DevSecOps | Governance
+
+[View Repository](https://github.com/tyedunbar/enterprise-cloud-security-architecture)
+
+---
+
+<p align="center">
+  <b>BUILDING SECURE INFRASTRUCTURE • AUTOMATING OPERATIONS • ENGINEERING RESILIENT SYSTEMS</b>
+</p>
+
+---
 
 🏗️ ARCHITECTURE & ENGINEERING PRINCIPLES
 
