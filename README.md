@@ -31,135 +31,112 @@ I am particularly interested in the intersection of Cloud Architecture, Infrastr
 
 My approach to technology is rooted in understanding both the business objectives and the technical environments that support them. I am actively developing my technical capabilities through hands-on labs, infrastructure projects, security implementations, and continuous professional development.
 
-Long-Term Career Objective: Cloud Security Architect or Linux Systems Architect
+Long-Term Career Objective: Cloud Security Architect
 
 Professional Focus: Designing, implementing, and securing scalable, resilient, and enterprise-ready technology environments.
 
+<hr/>
+
+<h2 align="center">🎯 AREAS OF SPECIALIZATION</h2>
+
 <div align="center">
-🎯 AREAS OF SPECIALIZATION
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-☁️ Cloud Computing & Architecture
-
-AWS Cloud Infrastructure
-
-Cloud Architecture & Design
-
-Cloud Governance
-
-Infrastructure as Code
-
-Cloud Security Fundamentals
-
-Scalable Infrastructure
-
-</td> <td width="50%" valign="top">
-
-🔐 Cybersecurity & Information Security
-
-Security Architecture
-
-Identity & Access Management
-
-Privileged Access Management
-
-Vulnerability Management
-
-Security Controls
-
-Risk & Compliance
-
-</td> </tr> <tr> <td width="50%" valign="top">
-
-🖥️ Systems & Infrastructure
-
-Linux Administration
-
-Red Hat Enterprise Linux
-
-Windows Infrastructure
-
-System Hardening
-
-Network Security
-
-Infrastructure Operations
-
-</td> <td width="50%" valign="top">
-
-⚙️ Automation & Engineering
-
-Python
-
-Bash Scripting
-
-Terraform
-
-Docker
-
-Kubernetes
-
-Configuration Management
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-📊 Technical Project Delivery
-
-Enterprise Technology Projects
-
-Agile & Scrum
-
-SAFe Framework
-
-Project Governance
-
-RAID Management
-
-Stakeholder Management
-
-</td>
-<td width="50%" valign="top">
-
-📈 Data & Analytics
-
-Microsoft Power BI
-
-Advanced Excel
-
-Data Analysis
-
-Process Optimization
-
-KPI Reporting
-
-Operational Performance
-
-</td>
-</tr>
-</table>
+| **Specialization** | **Focus Areas** |
+|:---|:---|
+| ☁️ **Cloud & Architecture** | AWS, Cloud Infrastructure, Cloud Governance, IaC |
+| 🔐 **Cybersecurity** | Security Architecture, IAM, PAM, Zero Trust, Risk & Compliance |
+| 🖥️ **Systems & Infrastructure** | Linux, RHEL, Windows, System Hardening, Network Security |
+| ⚙️ **Automation & Engineering** | Python, Bash, Ansible, Terraform, Docker, Kubernetes |
+| 📊 **Technical Project Delivery** | Agile, Scrum, SAFe, Project Governance, RAID, Stakeholder Management |
+| 📈 **Data & Analytics** | Power BI, Advanced Excel, Data Analysis, KPI Reporting |
 
 </div>
 
-🛠️ TECHNOLOGY STACK
+<hr/>
 
-Cloud & Infrastructure
+<h2 align="center">⚙️ TECHNOLOGY STACK & TECHNICAL INTERESTS</h2>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=aws,azure,terraform,docker,kubernetes,linux,redhat&theme=dark" />
+<p align="center">
+  <i>Technologies I'm developing, exploring, and applying through hands-on learning and technical projects.</i>
 </p>
 
-Programming & Automation
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>☁️ Cloud & Infrastructure</h3>
+      <img src="https://skillicons.dev/icons?i=aws,linux,windows&theme=dark" />
+      <p>AWS • Cloud Architecture • Networking • VPC • IAM • KMS</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🔐 Cybersecurity</h3>
+      <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" />
+      <p>Security Hardening • Zero Trust • IAM • RBAC • PAM • SIEM</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>💻 Programming & Scripting</h3>
+      <img src="https://skillicons.dev/icons?i=python,bash,powershell&theme=dark" />
+      <p>Python • Bash • PowerShell • Automation</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🔧 Infrastructure Automation</h3>
+      <img src="https://skillicons.dev/icons?i=ansible,terraform,github,git&theme=dark" />
+      <p>Ansible • OpenTofu • Git • GitHub Actions • CI/CD</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🐳 Containers & Orchestration</h3>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" />
+      <p>Docker • Kubernetes • Container Security</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>📊 Data & Analytics</h3>
+      <img src="https://skillicons.dev/icons?i=azure,mysql&theme=dark" />
+      <p>Power BI • Excel • SQL • Data Visualization</p>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,git,github,vscode&theme=dark" />
+<h3 align="center">🛡️ Security & Assessment Tools</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenSCAP-Security%20Compliance-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Trivy-Vulnerability%20Scanning-0EA5E9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prowler-Cloud%20Security-F97316?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wazuh-Security%20Monitoring-DB2777?style=for-the-badge"/>
 </p>
 
+<hr/>
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<p align="center">
+  <i>A snapshot of my development activity, contributions, and evolving technical interests.</i>
+</p>
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tyedunbar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tyedunbar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Programming Languages"/>
+
+</div>
+
+<div align="center">
+
+  <img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=tyedunbar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+<p align="center">
+  <i>Consistently learning, building, documenting, and contributing.</i>
+</p>
+
+<p align="center">
+  <i>My technical toolkit continues to evolve through certifications, labs, and hands-on portfolio projects.</i>
+</p>
 📜 TECHNICAL CERTIFICATION ROADMAP
 
 My technical certification roadmap is designed to develop the capabilities required for cloud security engineering, enterprise infrastructure, and security architecture.
@@ -183,7 +160,7 @@ My technical certification roadmap is designed to develop the capabilities requi
 | CompTIA Security+ | CompTIA | 🔄 In Progress |
 | AWS Certified Solutions Architect – Associate | Amazon Web Services | 🔄 In Progress |
 | Microsoft Certified: Identity and Access Administrator Associate / SC-300 | Microsoft | 🔄 In Progress |
-| Microsoft Certified: Security Operations Analyst / SC-500 | Microsoft | 📌 Planned |
+| Microsoft Certified: Cloud and AI Security Engineer Associate / SC-500 | Microsoft | 📌 Planned |
 | Red Hat Certified System Administrator (RHCSA) | Red Hat | 📌 Planned |
 | Red Hat Certified Engineer (RHCE) | Red Hat | 📌 Planned |
 | Certified Kubernetes Administrator (CKA) | CNCF | 📌 Planned |
@@ -339,35 +316,9 @@ Flagship enterprise architecture project integrating AWS infrastructure, Zero Tr
 
 The technical foundation I am developing is centered around the following principles:
 
-Implementation Focus, Zero Trust, Identity-centric security and continuous verification, Least Privilege, Restricting access to necessary permissions, Defense in Depth, Multiple layers of security controls, Infrastructure as Code, Consistent, repeatable infrastructure deployments, Automation, Reducing manual configuration and operational overhead, Resilience, Designing reliable and recoverable environments, Governance, Maintaining security, accountability, and compliance
+Zero Trust • Least Privilege • Defense in Depth • Infrastructure as Code • Automation • Resilience • Governance
 
 My goal is to understand not only how to deploy technology, but also how to evaluate its security, operational impact, scalability, and long-term sustainability.
-
----
-
----
-
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
-
-<p align="center">
-  <i>A look at my development activity, coding languages, and contributions.</i>
-</p>
-
-<div align="center">
-
-  <img src="https://github-stats-extended.vercel.app/api?username=tyedunbar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
-
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tyedunbar&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=tyedunbar&theme=tokyonight&hide_border=true" height="165" alt="GitHub Contribution Streak"/>
-
-</div>
 
 ---
 
