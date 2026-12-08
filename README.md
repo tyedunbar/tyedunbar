@@ -155,7 +155,8 @@ _My technical certification roadmap is designed to develop the capabilities requ
 |---|---|---|
 | CompTIA Security+ | CompTIA | 🔄 In Progress |
 | AWS Certified Solutions Architect – Associate | Amazon Web Services | 🔄 In Progress |
-| Microsoft Certified: Identity and Access Administrator Associate / SC-300 | Microsoft | 🔄 In Progress |
+| Microsoft Certified: Azure Administrator Associate / AZ-104 | Microsoft | 🔄 In Progress |
+| Microsoft Certified: Identity and Access Administrator Associate / SC-300 | Microsoft | 📌 Planned |
 | Microsoft Certified: Cloud and AI Security Engineer Associate / SC-500 | Microsoft | 📌 Planned |
 | Red Hat Certified System Administrator (RHCSA) | Red Hat | 📌 Planned |
 | Red Hat Certified Engineer (RHCE) | Red Hat | 📌 Planned |
